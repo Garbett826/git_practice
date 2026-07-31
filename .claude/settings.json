@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Interactive_Brokers_IBKR__get_watchlists",
+      "mcp__Interactive_Brokers_IBKR__get_watchlist",
+      "mcp__Interactive_Brokers_IBKR__get_price_history",
+      "mcp__Interactive_Brokers_IBKR__get_price_snapshot",
+      "WebSearch"
+    ]
+  }
+}
